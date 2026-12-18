@@ -14,7 +14,7 @@ int main(void)
     }
     else if (mark>=60 && mark<=69)
     {
-        printf("At %d you have a C");
+        printf("At %d you have a C",mark);
     }
     else if (mark>=50 && mark<=59)
     {
